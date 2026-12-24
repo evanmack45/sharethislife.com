@@ -6,4 +6,4 @@ GitHub Pages publishes the `main` branch at https://sharethislife.com. **Merging
 - Merge only after the owner has said yes to this change going live.
 - After merging, open the live site and check that the change is there and that nothing else broke.
 
-README.md says how the site is made.
+**The pages here are made by a build step. Do not edit them by hand:** the next build overwrites the change. The source is kept outside this repository, so ask the owner for it first. README.md says more.
